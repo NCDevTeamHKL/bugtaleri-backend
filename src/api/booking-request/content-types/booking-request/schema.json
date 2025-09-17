@@ -11,17 +11,33 @@
   },
   "pluginOptions": {},
   "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "description": {
+      "type": "blocks"
+    },
     "institution_name": {
       "type": "string"
     },
     "contact_email": {
       "type": "email"
     },
-    "requested_date": {
-      "type": "date"
-    },
     "message": {
       "type": "text"
+    },
+    "requested_date": {
+      "type": "date"
     },
     "contact_person": {
       "type": "string"
