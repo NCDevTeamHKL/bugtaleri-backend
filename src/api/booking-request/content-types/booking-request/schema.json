@@ -22,6 +22,12 @@
     },
     "message": {
       "type": "text"
+    },
+    "contact_person": {
+      "type": "string"
+    },
+    "workshop_address": {
+      "type": "string"
     }
   }
 }

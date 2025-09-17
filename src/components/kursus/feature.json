@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_kursus_features",
+  "info": {
+    "displayName": "Feature",
+    "icon": "star"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string"
+    },
+    "icon_name": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

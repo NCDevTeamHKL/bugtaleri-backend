@@ -33,6 +33,12 @@
     "slug": {
       "type": "uid",
       "targetField": "name"
+    },
+    "category": {
+      "type": "string"
+    },
+    "stock_quantity": {
+      "type": "integer"
     }
   }
 }
